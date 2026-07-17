@@ -499,6 +499,111 @@ header h2 {
     color: var(--muted);
 }
 
+.tool-card,
+.consent-manager {
+    padding: 24px;
+    background: linear-gradient(135deg, #fff7ea, #fffdf8);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    box-shadow: 0 10px 24px rgba(93, 55, 20, 0.08);
+}
+
+.tool-card h3,
+.consent-manager h3 {
+    color: var(--brand-strong);
+    margin-bottom: 10px;
+}
+
+.tool-card p,
+.consent-manager p,
+.tool-result p,
+.practice-answer p {
+    color: var(--muted);
+}
+
+.tool-controls {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 18px;
+}
+
+.tool-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.tool-field label {
+    color: var(--brand-strong);
+    font-weight: 700;
+}
+
+.tool-field select {
+    min-height: 46px;
+    padding: 0 12px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--line-strong);
+    background: #fffdf9;
+    color: var(--text);
+    font: inherit;
+}
+
+.tool-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.tool-result,
+.practice-answer {
+    margin-top: 18px;
+    padding: 18px;
+    border-radius: var(--radius-sm);
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid var(--line);
+}
+
+.tool-result strong,
+.practice-answer strong {
+    color: var(--brand-strong);
+}
+
+.tool-result.is-accepted,
+.consent-status.is-accepted {
+    background: var(--accent-soft);
+    border-color: rgba(20, 83, 45, 0.2);
+}
+
+.tool-result.is-declined,
+.consent-status.is-declined {
+    background: var(--warning-soft);
+    border-color: rgba(180, 83, 9, 0.22);
+}
+
+.practice-card {
+    margin-top: 18px;
+    padding: 20px;
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid var(--line);
+}
+
+.practice-question {
+    color: var(--brand-strong);
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.consent-status {
+    margin-top: 18px;
+    padding: 16px 18px;
+    border-radius: var(--radius-sm);
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid var(--line);
+}
+
 .highlight-card {
     background: linear-gradient(135deg, #fff4df, #fffbf4);
 }
@@ -1096,6 +1201,11 @@ section {
     margin: 0;
 }
 
+.cookie-consent-content a {
+    color: var(--brand-strong);
+    font-weight: 700;
+}
+
 .cookie-consent-buttons {
     display: flex;
     gap: 10px;
@@ -1205,6 +1315,10 @@ section {
     .cookie-consent-buttons {
         flex-direction: column;
         align-items: stretch;
+    }
+
+    .tool-controls {
+        grid-template-columns: 1fr;
     }
 
     .btn,

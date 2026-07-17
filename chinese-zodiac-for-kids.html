@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -18,12 +18,52 @@
     <meta name="twitter:description" content="Help children learn the 12 Chinese zodiac animals with a simple and family-friendly explanation.">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3376278485410551"
-        crossorigin="anonymous"></script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the simplest way to teach the Chinese zodiac to children?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start with the 12 animals, use a few anchor points such as Rat first and Pig last, and let children repeat the order through a game or short practice round."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should children treat zodiac traits as fixed predictions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. For children, the zodiac works best as cultural storytelling and memory practice rather than as strict prediction."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do adults still need the January birthday page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because children born in January or early February may belong to the previous zodiac year, so adults sometimes need to check the Lunar New Year boundary."
+          }
+        }
+      ]
+    }
+    </script>
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
-    <nav class="navbar" aria-label="Primary">
+    
+    <div id="cookie-consent" class="cookie-consent" aria-live="polite">
+        <div class="cookie-consent-content">
+            <p>We use local storage to remember game progress and your ad choice. If you allow ads, the site may load Google AdSense scripts on this page. <a href="privacy.html">Read the privacy policy</a>.</p>
+            <div class="cookie-consent-buttons">
+                <button id="accept-cookies" class="btn-cookie btn-accept" type="button">Allow ads</button>
+                <button id="decline-cookies" class="btn-cookie btn-decline" type="button">Continue without ads</button>
+            </div>
+        </div>
+    </div>
+<nav class="navbar" aria-label="Primary">
         <div class="nav-container">
             <a href="index.html" class="nav-logo">Zodiac Quizzes</a>
             <ul class="nav-menu">
@@ -47,7 +87,8 @@
                     <div class="meta-list">
                         <span>Kids introduction</span>
                         <span>Simple vocabulary</span>
-                        <span>Last updated July 11, 2026</span>
+                        <span>Practice prompts included</span>
+                        <span>Last updated July 17, 2026</span>
                     </div>
                 </div>
             </div>
@@ -69,6 +110,20 @@
                 <h2>What the animals mean</h2>
                 <p>Each animal is connected with simple ideas. Dog is often linked with loyalty, Tiger with courage, Rabbit with gentleness, and Monkey with cleverness. These meanings are part of cultural storytelling, so they are best treated as symbols rather than strict rules.</p>
             </section>
+            <section class="content-grid">
+                <article class="content-card highlight-card">
+                    <h3>Five-minute class starter</h3>
+                    <p>Ask children to say the first, fifth, seventh, and last animals: Rat, Dragon, Horse, and Pig. Those four anchors make the whole order easier to rebuild.</p>
+                </article>
+                <article class="content-card">
+                    <h3>Family conversation prompt</h3>
+                    <p>Pick one animal and ask what physical clue makes it easy to remember. Dragon can fly in stories, Rabbit has long ears, and Horse is easy to connect with running.</p>
+                </article>
+                <article class="content-card">
+                    <h3>Important adult check</h3>
+                    <p>If a child was born near Lunar New Year, confirm the exact date before assigning the zodiac sign. That prevents the most common family mistake.</p>
+                </article>
+            </section>
             <section class="article-section">
                 <h2>A good way to teach it</h2>
                 <ul>
@@ -78,9 +133,58 @@
                     <li>Play a clue game for practice.</li>
                 </ul>
             </section>
+            <section class="tool-card" aria-labelledby="kids-practice-title">
+                <h2 id="kids-practice-title">Quick Practice Card</h2>
+                <p>Use this short prompt box for family reading, tutoring, or a classroom warm-up. It gives one simple order or year question at a time and reveals the answer only when the learner is ready.</p>
+                <div class="practice-card">
+                    <p id="practice-question" class="practice-question"></p>
+                    <div id="practice-answer" class="practice-answer" hidden></div>
+                    <div class="tool-actions">
+                        <button id="practice-reveal-btn" class="btn btn-primary" type="button">Reveal answer</button>
+                        <button id="practice-next-btn" class="btn btn-secondary" type="button">Next prompt</button>
+                    </div>
+                </div>
+            </section>
+            <section class="table-wrap">
+                <table class="info-table">
+                    <thead>
+                        <tr>
+                            <th>Simple memory anchor</th>
+                            <th>Why it helps</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Rat is first</td><td>It gives children a clean starting point.</td></tr>
+                        <tr><td>Dragon is fifth</td><td>It is the most famous sign, so its position is easy to remember.</td></tr>
+                        <tr><td>Horse is seventh</td><td>It sits in the middle of the cycle and helps rebuild the second half.</td></tr>
+                        <tr><td>Pig is last</td><td>It closes the order and makes the full list feel complete.</td></tr>
+                    </tbody>
+                </table>
+            </section>
             <section class="article-section">
                 <h2>Important detail for adults helping children</h2>
                 <p>If a child was born in January or early February, the zodiac animal may depend on Lunar New Year rather than the calendar year alone. Adults can use the site's year chart and January birthday page to check that detail.</p>
+            </section>
+            <section class="faq-section">
+                <h2 class="section-title">Questions parents and teachers often ask</h2>
+                <div class="faq-grid">
+                    <article class="faq-card">
+                        <h3>Is this page written for small children only?</h3>
+                        <p>No. It is also for parents, tutors, and teachers who want simpler wording than a long adult guide.</p>
+                    </article>
+                    <article class="faq-card">
+                        <h3>Should the zodiac be taught as a strict personality rule?</h3>
+                        <p>No. For children, the safest explanation is that the zodiac uses animals and symbols to tell cultural stories.</p>
+                    </article>
+                    <article class="faq-card">
+                        <h3>What page comes next after this one?</h3>
+                        <p>Use the full year chart for birthdays, the animal page for comparisons, or the homepage quiz for practice.</p>
+                    </article>
+                </div>
+            </section>
+            <section class="article-section">
+                <h2>Editorial note</h2>
+                <p>This page is maintained by the Zodiac Quizzes Editorial Team for family and classroom use. It is updated when the site adds better examples, simpler wording, or new practice material that helps children learn without relying on copied horoscope text.</p>
             </section>
             <section class="quick-links">
                 <h2>Helpful pages</h2>
@@ -123,5 +227,8 @@
             <p>Copyright 2026 Zodiac Quizzes.</p>
         </div>
     </footer>
+    <script src="site.js"></script>
 </body>
 </html>
+
+

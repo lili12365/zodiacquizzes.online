@@ -895,6 +895,10 @@ function updateScoreDisplay() {
 }
 
 function initCookieConsent() {
+    if (window.ZQSiteConsentManaged) {
+        return;
+    }
+
     const cookieConsent = document.getElementById("cookie-consent");
     const acceptButton = document.getElementById("accept-cookies");
     const declineButton = document.getElementById("decline-cookies");

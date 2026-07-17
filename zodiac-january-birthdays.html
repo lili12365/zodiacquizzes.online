@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -18,12 +18,52 @@
     <meta name="twitter:description" content="Understand why January birthdays require a Lunar New Year check before assigning the zodiac animal.">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3376278485410551"
-        crossorigin="anonymous"></script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why can a January birthday have the previous zodiac sign?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Chinese zodiac year changes on Lunar New Year, not on January 1. A January birthday often falls before that change."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happened in 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lunar New Year in 2026 fell on February 17, 2026, so birthdays before that date still belonged to the previous zodiac year."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this matter for birthdays later in the year?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually no. The boundary issue matters most for January and early-February birthdays."
+          }
+        }
+      ]
+    }
+    </script>
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
-    <nav class="navbar" aria-label="Primary">
+    
+    <div id="cookie-consent" class="cookie-consent" aria-live="polite">
+        <div class="cookie-consent-content">
+            <p>We use local storage to remember game progress and your ad choice. If you allow ads, the site may load Google AdSense scripts on this page. <a href="privacy.html">Read the privacy policy</a>.</p>
+            <div class="cookie-consent-buttons">
+                <button id="accept-cookies" class="btn-cookie btn-accept" type="button">Allow ads</button>
+                <button id="decline-cookies" class="btn-cookie btn-decline" type="button">Continue without ads</button>
+            </div>
+        </div>
+    </div>
+<nav class="navbar" aria-label="Primary">
         <div class="nav-container">
             <a href="index.html" class="nav-logo">Zodiac Quizzes</a>
             <ul class="nav-menu">
@@ -47,7 +87,8 @@
                     <div class="meta-list">
                         <span>Practical date guide</span>
                         <span>Lunar New Year note</span>
-                        <span>Last updated July 11, 2026</span>
+                        <span>Checker supports 2011-2043</span>
+                        <span>Last updated July 17, 2026</span>
                     </div>
                 </div>
             </div>
@@ -63,7 +104,7 @@
             </section>
             <section class="article-section">
                 <h2>Example of how this changes the answer</h2>
-                <p>Suppose a calendar chart says 2026 is the Year of the Horse. That is broadly true for the zodiac year, but someone born in early January 2026 might still fall under the previous zodiac year if Lunar New Year has not happened yet. The correct answer depends on the exact birthday and the exact Lunar New Year date for that year.</p>
+                <p>Suppose a calendar chart says 2026 is the Year of the Horse. That is broadly true for the zodiac year, but someone born in early January 2026 might still fall under the previous zodiac year if Lunar New Year has not happened yet. In 2026, Lunar New Year fell on February 17, 2026. That means a birthday on February 16, 2026 still points to Snake, while a birthday on February 17, 2026 switches to Horse.</p>
             </section>
             <section class="article-section">
                 <h2>Best way to check your sign</h2>
@@ -73,6 +114,51 @@
                     <li>If your birthday came before Lunar New Year, use the previous zodiac year.</li>
                 </ul>
             </section>
+            <section class="tool-card" aria-labelledby="birthday-checker-title">
+                <h2 id="birthday-checker-title">January and Early-February Checker</h2>
+                <p>Use this quick checker if your birthday falls near the Lunar New Year boundary. It covers 2011 through 2043 using date references from the Hong Kong Observatory conversion tables.</p>
+                <div class="tool-controls">
+                    <div class="tool-field">
+                        <label for="birthday-year">Birth year</label>
+                        <select id="birthday-year" name="birthday-year"></select>
+                    </div>
+                    <div class="tool-field">
+                        <label for="birthday-month">Birth month</label>
+                        <select id="birthday-month" name="birthday-month"></select>
+                    </div>
+                    <div class="tool-field">
+                        <label for="birthday-day">Birth day</label>
+                        <select id="birthday-day" name="birthday-day"></select>
+                    </div>
+                </div>
+                <div class="tool-actions">
+                    <button id="birthday-check-btn" class="btn btn-primary" type="button">Check zodiac sign</button>
+                    <a class="btn btn-secondary" href="zodiac-years.html">Open full year chart</a>
+                </div>
+                <div id="birthday-check-result" class="tool-result" aria-live="polite"></div>
+            </section>
+            <section class="table-wrap">
+                <table class="info-table">
+                    <thead>
+                        <tr>
+                            <th>Calendar year</th>
+                            <th>Lunar New Year date</th>
+                            <th>Before that date</th>
+                            <th>On or after that date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>2024</td><td>February 10, 2024</td><td>Rabbit</td><td>Dragon</td></tr>
+                        <tr><td>2025</td><td>January 29, 2025</td><td>Dragon</td><td>Snake</td></tr>
+                        <tr><td>2026</td><td>February 17, 2026</td><td>Snake</td><td>Horse</td></tr>
+                        <tr><td>2027</td><td>February 6, 2027</td><td>Horse</td><td>Goat</td></tr>
+                        <tr><td>2028</td><td>January 26, 2028</td><td>Goat</td><td>Monkey</td></tr>
+                        <tr><td>2029</td><td>February 13, 2029</td><td>Monkey</td><td>Rooster</td></tr>
+                        <tr><td>2030</td><td>February 3, 2030</td><td>Rooster</td><td>Dog</td></tr>
+                        <tr><td>2031</td><td>January 23, 2031</td><td>Dog</td><td>Pig</td></tr>
+                    </tbody>
+                </table>
+            </section>
             <section class="article-section">
                 <h2>Who usually needs this page</h2>
                 <p>This issue matters most for people born in January and early February. Readers born later in the year usually do not need to worry because the zodiac year has already changed by then.</p>
@@ -80,6 +166,27 @@
             <section class="article-section">
                 <h2>Why the boundary matters</h2>
                 <p>Many year charts flatten the zodiac into one animal per calendar year, which is convenient but incomplete. Explaining the Lunar New Year boundary makes the answer more accurate for a very common real-world question: whether someone born near the start of the year belongs to the previous sign or the next one.</p>
+            </section>
+            <section class="faq-section">
+                <h2 class="section-title">Frequently asked questions about January birthdays</h2>
+                <div class="faq-grid">
+                    <article class="faq-card">
+                        <h3>Why is January the problem month?</h3>
+                        <p>Because the zodiac year changes on Lunar New Year, not on January 1. January birthdays often happen before that change.</p>
+                    </article>
+                    <article class="faq-card">
+                        <h3>What about early February?</h3>
+                        <p>Early February can still belong to the previous sign when Lunar New Year arrives later in the month, as it did on February 17, 2026.</p>
+                    </article>
+                    <article class="faq-card">
+                        <h3>Can a simple year chart still help?</h3>
+                        <p>Yes. A year chart is still the fastest first step. You only need the boundary check for birthdays near the start of the year.</p>
+                    </article>
+                </div>
+            </section>
+            <section class="article-section">
+                <h2>Editorial note</h2>
+                <p>This page is maintained by the Zodiac Quizzes Editorial Team and reviewed when year-boundary questions become common in reader mail. The examples use the standard 12-animal cycle plus published Gregorian-lunar conversion dates for the relevant years.</p>
             </section>
             <section class="quick-links">
                 <h2>Related pages</h2>
@@ -122,5 +229,8 @@
             <p>Copyright 2026 Zodiac Quizzes.</p>
         </div>
     </footer>
+    <script src="site.js"></script>
 </body>
 </html>
+
+
